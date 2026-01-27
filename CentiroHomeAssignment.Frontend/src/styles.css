@@ -1,0 +1,65 @@
+/* You can add global styles to this file, and also import other style files */
+
+@import "tailwindcss";
+
+@theme {
+  --color-primary-50: oklch(0.97 0.01 264);
+  --color-primary-100: oklch(0.93 0.03 264);
+  --color-primary-200: oklch(0.86 0.06 264);
+  --color-primary-300: oklch(0.76 0.12 264);
+  --color-primary-400: oklch(0.64 0.2 264);
+  --color-primary-500: oklch(0.54 0.25 264);
+  --color-primary-600: oklch(0.46 0.25 264);
+  --color-primary-700: oklch(0.39 0.2 264);
+  --color-primary-800: oklch(0.33 0.15 264);
+  --color-primary-900: oklch(0.28 0.1 264);
+  --color-primary-950: oklch(0.19 0.06 264);
+
+  --color-success-50: oklch(0.97 0.02 142);
+  --color-success-500: oklch(0.65 0.15 142);
+  --color-success-600: oklch(0.55 0.15 142);
+
+  --color-danger-50: oklch(0.97 0.02 25);
+  --color-danger-500: oklch(0.62 0.22 25);
+  --color-danger-600: oklch(0.52 0.22 25);
+}
+
+* {
+  @apply border-gray-200;
+}
+
+body {
+  @apply bg-gray-50 text-gray-900;
+}
+
+.btn {
+  @apply px-4 py-2 rounded-lg font-medium transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2;
+}
+
+.btn-primary {
+  @apply bg-primary-600 text-white hover:bg-primary-700 focus:ring-primary-500;
+}
+
+.btn-secondary {
+  @apply bg-gray-100 text-gray-700 hover:bg-gray-200 focus:ring-gray-500;
+}
+
+.btn-danger {
+  @apply bg-danger-500 text-white hover:bg-danger-600 focus:ring-danger-500;
+}
+
+.btn-success {
+  @apply bg-success-500 text-white hover:bg-success-600 focus:ring-success-500;
+}
+
+.card {
+  @apply bg-white rounded-xl shadow-sm border border-gray-200;
+}
+
+.input {
+  @apply w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent;
+}
+
+.label {
+  @apply block text-sm font-medium text-gray-700 mb-1;
+}
