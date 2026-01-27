@@ -83,7 +83,7 @@ CentiroHomeAssignment/
 ├── CentiroHomeAssignment.Infrastructure/   # Data access, CSV loading
 ├── CentiroHomeAssignment.API/              # REST API and middleware
 ├── CentiroHomeAssignment.Frontend/         # Angular 21 SPA
-└── CentiroHomeAssignment.Tests/            # Unit and integration tests
+└── CentiroHomeAssignment.Tests/            # Unit tests
 ```
 
 ## Key Design Decisions
